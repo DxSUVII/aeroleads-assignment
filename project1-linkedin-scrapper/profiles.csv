@@ -1,0 +1,4 @@
+url,name,headline,company,location,source
+https://github.com/torvalds,Linus Torvalds,,Linux Foundation,"Portland, OR",GitHub
+https://github.com/gvanrossum,Guido van Rossum,,Microsoft,San Francisco Bay Area,GitHub
+https://github.com/guido,Guido,,oracle,Italy,GitHub
